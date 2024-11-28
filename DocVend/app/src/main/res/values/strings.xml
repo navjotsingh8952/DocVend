@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">DocVend</string>
+    <string name="doctor">Doctor</string>
+    <string name="patient">Patient</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="name">Name</string>
+    <string name="register">Register</string>
+    <string name="already_have_an_account_login">Already have an account? Login</string>
+    <string name="register_as">Register as</string>
+    <string name="add_appointment">Add appointment</string>
+    <string name="logout">Logout</string>
+    <string name="symptoms_s">Symptoms: %s</string>
+    <string name="diagonosis_s">Diagonosis: %s</string>
+    <string name="prescription_s">Prescription: %s</string>
+    <string name="created_at_s">Created at: %s</string>
+</resources>
